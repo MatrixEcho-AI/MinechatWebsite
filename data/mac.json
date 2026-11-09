@@ -2,10 +2,26 @@
   "platform": "mac",
   "label": "macOS",
   "supported": true,
-  "latestVersion": "8.0.0",
-  "updatedAt": "2026-10-24",
+  "latestVersion": "8.1.0",
+  "updatedAt": "2026-11-09",
   "description": "Minechat macOS 桌面版下载信息。",
   "versions": [
+    {
+      "version": "8.1.0",
+      "releaseDate": "2026-11-09",
+      "supported": true,
+      "notes": [
+        "优化前端页面布局。"
+      ],
+      "downloads": [
+        {
+          "name": "macOS v8.1.0 安装包",
+          "kind": "DMG",
+          "file": "Minechat-8.1.0-mac.dmg",
+          "url": "./downloads/Minechat-8.1.0-mac.dmg"
+        }
+      ]
+    },
     {
       "version": "8.0.0",
       "releaseDate": "2026-10-24",
