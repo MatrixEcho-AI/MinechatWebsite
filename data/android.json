@@ -2,10 +2,31 @@
   "platform": "android",
   "label": "Android",
   "supported": true,
-  "latestVersion": "11.0",
-  "updatedAt": "2026-11-27",
+  "latestVersion": "11.1",
+  "updatedAt": "2026-12-02",
   "description": "Minechat Android 移动版下载信息。",
   "versions": [
+      {
+        "version": "11.1",
+        "releaseDate": "2026-12-02",
+        "supported": true,
+        "notes": [
+          "全局搜索支持按联系人、群聊、聊天记录、图文和签名档分类查看；聊天记录可按会话、发送人和日期筛选，点选结果可定位到原消息。",
+          "聊天记录筛选和表单改用应用内日历，支持选择日期区间和填写日期时间。",
+          "聊天文字统一通过键盘发送；输入时图片按钮自动让位，附件和表情面板展开时输入栏同步移动。",
+          "优化图片编辑器的裁剪、保存和照片方向处理，修复媒体页面上下出现白边的问题。",
+          "修复部分新版安卓设备打开大地图时崩溃、表情面板最右列被裁切，以及上翻加载历史消息后滑动失去惯性的问题。",
+          "会话列表顶部合并展示全服聊天、信箱和公告，改进发送坐标和写文章时的选项菜单。"
+        ],
+        "downloads": [
+          {
+            "name": "Android 安装包",
+            "kind": "APK",
+            "file": "Minechat-11.1-android.apk",
+            "url": "./downloads/Minechat-11.1-android.apk"
+          }
+        ]
+      },
       {
         "version": "11.0",
         "releaseDate": "2026-11-27",
