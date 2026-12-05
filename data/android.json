@@ -2,10 +2,31 @@
   "platform": "android",
   "label": "Android",
   "supported": true,
-  "latestVersion": "11.1",
-  "updatedAt": "2026-12-02",
+  "latestVersion": "11.2",
+  "updatedAt": "2026-12-06",
   "description": "Minechat Android 移动版下载信息。",
   "versions": [
+      {
+        "version": "11.2",
+        "releaseDate": "2026-12-06",
+        "supported": true,
+        "notes": [
+          "私聊和群聊支持左右滑动浏览会话里的图片。合并转发也支持连续查看当前层的图片。",
+          "私聊、群聊和全服聊天接入新版搜索，默认搜索当前会话，点选结果可定位到对应消息。",
+          "优化视频查看器的返回按钮，拖动进度条时可实时预览画面。",
+          "重新设计文件预览中的图片、表格、演示文稿、压缩包和视频等文件类型图标。",
+          "会话、玩家、图文和工作台顶部采用渐变透明背景，并缩小工作台顶部与卡片之间的间距。",
+          "更新游玩时长记录按钮的图标和群聊成员管理按钮的配色。"
+        ],
+        "downloads": [
+          {
+            "name": "Android 安装包",
+            "kind": "APK",
+            "file": "Minechat-11.2-android.apk",
+            "url": "./downloads/Minechat-11.2-android.apk"
+          }
+        ]
+      },
       {
         "version": "11.1",
         "releaseDate": "2026-12-02",
@@ -51,7 +72,7 @@
       {
         "version": "10.1",
         "releaseDate": "2026-10-24",
-        "supported": true,
+        "supported": false,
         "notes": [
           "新增信箱功能。",
           "优化前端页面布局。"
@@ -68,7 +89,7 @@
       {
         "version": "10.0",
         "releaseDate": "2026-10-18",
-        "supported": true,
+        "supported": false,
         "notes": [
           "新增群聊全员禁言与成员禁言，支持时长设置、名单管理和解除。",
           "新增富文本文章编辑器，支持文字排版、图片上传及世界和类型分类。",
@@ -89,7 +110,7 @@
       {
         "version": "9.2",
         "releaseDate": "2026-09-27",
-        "supported": true,
+        "supported": false,
         "notes": [
           "支持自定义应用主题色。",
           "优化消息发送进度与重试，离开聊天后仍可继续发送。",
@@ -110,7 +131,7 @@
       {
         "version": "9.1",
         "releaseDate": "2026-09-23",
-        "supported": true,
+        "supported": false,
         "notes": [
           "修复热更新的若干问题。"
         ],
@@ -126,7 +147,7 @@
       {
         "version": "9.0",
         "releaseDate": "2026-09-21",
-        "supported": true,
+        "supported": false,
         "notes": [
           "支持热更新。"
         ],
